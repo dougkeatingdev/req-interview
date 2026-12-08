@@ -1,0 +1,16 @@
+{
+  "name": "agentic-requirements-interview",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun --filter '*' dev",
+    "dev:api": "bun --filter @req-elicit/api dev",
+    "dev:web": "bun --filter @req-elicit/web dev",
+    "build": "bun --filter @req-elicit/shared build; bun --filter @req-elicit/api build; bun --filter @req-elicit/web build",
+    "test": "bun test",
+    "typecheck": "bun --filter @req-elicit/shared typecheck; bun --filter @req-elicit/api typecheck; bun --filter @req-elicit/web typecheck"
+  }
+}
